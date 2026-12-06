@@ -1,23 +1,13 @@
-
-
 ![Header](./header.svg)
 
-\<p align="center">   \<img src="./about.svg" width="100%" /> \</p>
+![About](./about.svg)
 
-\<p align="center">   \<img src="./skills.svg" width="100%" /> \</p>
+![Skills](./skills.svg)
 
-### 🛠️ Tech Stack
+![Tech Stack](./skills_interest.svg)
 
-\<p align="center">   \<img src="./skills_interest.svg" width="100%" /> \</p>
+![Areas of Interest](./skills_interest1.svg)
 
-### 📌 Areas of Interest
+![GitHub Stats](./gh-stats.svg)
 
-\<p align="center">   \<img src="./skills_interest1.svg" width="100%" /> \</p>
-
-\<p align="center">   \<img src="./gh-stats.svg" width="100%" /> \</p>
-
-### 📫 Let's Connect!
-
-Feel free to explore my repositories and projects. Always open to learning, collaboration, and new opportunities!
-
-\<p align="center">   \<img src="./footer.svg" width="100%" /> \</p>
+![Footer](./footer.svg)
