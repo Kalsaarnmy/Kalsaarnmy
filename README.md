@@ -3,11 +3,6 @@
   <img src="./header.svg" width="100%" />
 </p>
 
-# Hi there! 👋 I'm Inanda Kalsa
-
-🎓 **Informatics Student | Data Enthusiast | Web Developer**
-
-Welcome to my GitHub profile! I'm an Informatics student passionate about exploring data, building web applications, and using technology to solve real-world problems.
 
 <p align="center">
   <img src="./about.svg" width="100%" />
@@ -26,29 +21,6 @@ Welcome to my GitHub profile! I'm an Informatics student passionate about explor
 </p>
 
 ### 🛠️ Tech Stack
-
-**Programming Languages**
-- Python
-- Java
-- JavaScript
-- SQL
-- C
-- Golang
-
-**Data & AI**
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- OpenCV
-
-**Web Development**
-- HTML
-- CSS
-- React.js
-- Node.js
-- REST API
 
 **Tools**
 - Git & GitHub
