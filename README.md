@@ -21,12 +21,12 @@
 ![Areas of Interest](./skills_interest1.svg)
 
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](./gh-stats.svg)
 
 
-## 📫 Let's Connect!
+## Let's Connect!
 
 Feel free to explore my repositories and projects. Always open to learning, sharing ideas, and collaborating!
 
