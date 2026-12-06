@@ -22,12 +22,9 @@
 
 ### 🛠️ Tech Stack
 
-**Tools**
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-- MySQL
+<p align="center">
+  <img src="./skills_interest.svg" width="100%" />
+</p>
 
 ### 📌 Areas of Interest
 
@@ -45,6 +42,6 @@
 
 Feel free to explore my repositories and projects. Always open to learning, collaboration, and new opportunities!
 
-<p align="center">
+<p align="center">a
   <img src="./footer.svg" width="100%" />
 </p>
