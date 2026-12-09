@@ -1,24 +1,88 @@
 
 
 ![Header](./header.svg)
-
-![About](./about.svg)
-
-## Skills
-
-![Skills](./skills.svg)
+<div align="center">
 
 
 
-## 🛠️ Tech Stack
+### Building ideas into intelligent solutions.
 
-![Tech Stack](./skills_interest.svg)
+*Informatics Student | AI & Data Science Enthusiast*
 
+<br/>
 
+<a href="https://github.com/Kalsaarnmy">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/inanda-kalsa-ratnamaya-987a99353/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:owie.louwe@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-## 📌 Areas of Interest
+</div>
 
-![Areas of Interest](./skills_interest1.svg)
+## ✦ About Me
+
+Hi! I'm **Inanda**, an Informatics student passionate about **Artificial Intelligence**, **Data Science**, and technology-driven solutions. I enjoy exploring how data can uncover meaningful insights and how intelligent systems can solve real-world problems.
+
+> 💡 *Technology is not just about writing code, but about understanding problems and building meaningful solutions.*
+
+---
+
+## ✦ Areas of Interest
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 Artificial Intelligence
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
+- Object Detection
+
+</td>
+<td width="50%">
+
+### 📊 Data Science
+
+- Data Cleaning & Preparation
+- Exploratory Data Analysis
+- Customer Segmentation
+- Data Visualization
+- Predictive Analytics
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,go,java,sql" />
+</p>
+
+### AI & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pytorch" />
+</p>
+
+### Tools & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,anaconda,mysql" />
+</p>
+
+---
 
 
 ## GitHub Statistics
