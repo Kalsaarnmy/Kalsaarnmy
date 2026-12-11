@@ -1,7 +1,8 @@
 
+<div align="center">
 
 ![Header](./Header1.svg)
-<div align="center">
+
 
 
 ### Building ideas into intelligent solutions.
