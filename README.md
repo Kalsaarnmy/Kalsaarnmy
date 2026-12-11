@@ -1,8 +1,7 @@
 
 
-![Header](./header.svg)
+![Header](./Header1.svg)
 <div align="center">
-
 
 
 ### Building ideas into intelligent solutions.
@@ -26,16 +25,15 @@
 ## ✦ About Me
 
 Hi! I'm **Inanda**, an Informatics student passionate about **Artificial Intelligence**, **Data Science**, and technology-driven solutions. I enjoy exploring how data can uncover meaningful insights and how intelligent systems can solve real-world problems.
-
-> 💡 *Technology is not just about writing code, but about understanding problems and building meaningful solutions.*
-
----
+<div align="center">
+ 💡 *Technology is not just about writing code, but about understanding problems and building meaningful solutions.*
+</div>
 
 ## ✦ Areas of Interest
-
+<div align="center">
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="left" valign="top">
 
 ### 🤖 Artificial Intelligence
 
@@ -46,7 +44,7 @@ Hi! I'm **Inanda**, an Informatics student passionate about **Artificial Intelli
 - Object Detection
 
 </td>
-<td width="50%">
+<td width="50%" align="left" valign="top">
 
 ### 📊 Data Science
 
@@ -59,6 +57,8 @@ Hi! I'm **Inanda**, an Informatics student passionate about **Artificial Intelli
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
